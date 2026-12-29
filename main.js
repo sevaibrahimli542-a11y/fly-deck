@@ -18,3 +18,28 @@ navLinks.addEventListener("click", (e) => {
 });
 
 
+
+const scrollRevealoption = {
+    origin:"bottom",
+    distance:"50px",
+    duration:"1000",
+};
+ scrollReveal().revael(".header__image img", {
+    ...scrollRevealoption,
+    origin: "right",
+ });
+
+ scrollReveal().revael(".header__content p", {
+    ...scrollRevealoption,
+    origin: "500",
+ });
+
+ scrollReveal().revael(".header__content h1", {
+    ...scrollRevealoption,
+    origin: "1000",
+ });
+
+ scrollReveal().revael(".header__btns", {
+    ...scrollRevealoption,
+    origin: "1500",
+ });
